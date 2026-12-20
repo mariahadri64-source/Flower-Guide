@@ -1,0 +1,27 @@
+
+data/*.db
+desktop.ini
+models/
+data/garden_images
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# Cache
+.pytest_cache/
+
+# System
+.DS_Store
